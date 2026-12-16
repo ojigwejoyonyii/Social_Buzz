@@ -1,10 +1,8 @@
 # Social Buzz Content Analysis
 
-A Power BI analysis of which content categories drive the most engagement on Social Buzz, a social platform where people post photos, videos, GIFs and audio and others react to them.
+![Social Buzz Power BI dashboard](https://github.com/ojigwejoyonyii/Social_Buzz/blob/main/Image/Dashboard.PNG)
 
 **Data period:** 18 June 2020 – 18 June 2021 · **Tools:** Power BI, Power Query, DAX · **Author:** Joy Onyinye
-
-![Social Buzz Power BI dashboard](images/dashboard.png)
 
 ## Contents
 
@@ -228,6 +226,8 @@ The one-page report (`Social_Buzz.pbix`) has:
 - **One bar chart:** reaction count by category.
 
 The chart ranks by reaction count, while this analysis ranks by popularity score. The top five categories are the same, but food and technology swap places.
+
+![dashboard](https://github.com/ojigwejoyonyii/Social_Buzz/blob/main/Image/Dashboard.PNG)
 
 ## Recommendations
 
