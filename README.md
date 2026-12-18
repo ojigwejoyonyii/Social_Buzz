@@ -1,5 +1,7 @@
 # Social Buzz Content Analysis
 
+![Cover](https://github.com/ojigwejoyonyii/Social_Buzz/blob/main/Image/cover%20page.jfif)
+
 > **Data period:** 18 June 2020 – 18 June 2021
 
 >  **Tools:** Microsoft Power BI, Power Query, DAX
