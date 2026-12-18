@@ -1,9 +1,12 @@
 # Social Buzz Content Analysis
 
-> **Data period:** 18 June 2020 – 18 June 2021 | **Tools:** Microsoft Power BI, Power Query, DAX
+> **Data period:** 18 June 2020 – 18 June 2021
+
+>  **Tools:** Microsoft Power BI, Power Query, DAX
+
 > **Prepared by:** Joy Onyinye
 
-An analysis of user engagement on Social Buzz, a social platform where people post photos, videos, GIFs and audio and other users react to them. The project cleans three raw CSV exports, combines them in a Power BI data model and ranks content categories by popularity.
+**An analysis of user engagement on Social Buzz, a social platform where people post photos, videos, GIFs and audio and other users react to them. The project cleans three raw CSV exports, combines them in a Power BI data model and ranks content categories by popularity.**
 
 ## Table of Contents
 
@@ -268,6 +271,8 @@ The Power BI report (`Social_Buzz.pbix`) contains a single page with:
 
 - **KPI cards (five):** Total number of content, total number of identifiable Social Buzz users, unidentified reaction records, total views/reactors and total number of identifiable users.
 - **Chart (one):** A bar chart of reaction counts by content category.
+
+![Dashboard](https://github.com/ojigwejoyonyii/Social_Buzz/blob/main/Image/Dashboard.PNG)
 
 ## 12. Key Findings and Insights
 
