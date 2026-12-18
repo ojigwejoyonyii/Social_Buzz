@@ -269,6 +269,8 @@ The Power BI report (`Social_Buzz.pbix`) contains a single page with:
 - **KPI cards (five):** Total number of content, total number of identifiable Social Buzz users, unidentified reaction records, total views/reactors and total number of identifiable users.
 - **Chart (one):** A bar chart of reaction counts by content category.
 
+![Dashboard](https://github.com/ojigwejoyonyii/Social_Buzz/blob/main/Image/Dashboard.PNG)
+
 ## 12. Key Findings and Insights
 
 1. **Animals, science, healthy eating, technology and food are the top five categories,** together accounting for 36.0% of total popularity score.
